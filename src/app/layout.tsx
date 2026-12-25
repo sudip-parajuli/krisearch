@@ -16,6 +16,7 @@ import { ServiceWorkerRegister } from "@/components/ServiceWorkerRegister";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import { SavedProvider } from "@/components/SavedProvider";
 import { FloatingAI } from "@/components/FloatingAI";
+import { Analytics } from "@vercel/analytics/next";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -135,6 +136,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             </SavedProvider>
           </ThemeProvider>
         </LanguageProvider>
+        <Analytics />
       </body>
     </html>
   );
